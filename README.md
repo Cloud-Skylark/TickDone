@@ -5,6 +5,7 @@ A modern, professionally architected Android application built with **Kotlin**, 
 ## 📱 Screenshots
 
 <p align="center">
+  <img src="screenshots/tickdone_s1.png" width="250"/>
   <img src="screenshots/todo_add_task.png" width="250"/>
   <img src="screenshots/todo_comlete_task.png" width="250"/>
 </p>
